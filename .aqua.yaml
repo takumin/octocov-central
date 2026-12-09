@@ -3,7 +3,7 @@
 # https://aquaproj.github.io/
 registries:
 - type: standard
-  ref: v4.596.0 # renovate: depName=aquaproj/aqua-registry
+  ref: v4.599.0 # renovate: depName=aquaproj/aqua-registry
 packages:
 - name: golang/go@go1.27.5
 - name: go-task/task@v3.55.0
