@@ -17,4 +17,4 @@ packages:
 - name: koalaman/shellcheck@v0.12.0
 - name: mvdan/sh@v3.15.0
 - name: securego/gosec@v2.30.0
-- name: golangci/golangci-lint@v2.15.0
+- name: golangci/golangci-lint@v2.16.0
